@@ -2,8 +2,9 @@ name: Build
 
 on:
   push:
-    branches: [main]
+    branches: [port/ios-17]
   pull_request:
+    branches: [port/ios-17]
 
 jobs:
   build:
